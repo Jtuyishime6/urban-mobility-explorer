@@ -371,6 +371,8 @@ def load_trips(
 ) -> tuple[int, int]:
     try:
         import pyarrow.parquet as parquet
+import utils.transport
+import utils.session
     except ImportError as exc:
         raise RuntimeError("Install backend dependencies with: pip install -r backend/requirements.txt") from exc
 
